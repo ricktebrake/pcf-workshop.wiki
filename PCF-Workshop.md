@@ -6,7 +6,7 @@ Throughout the workshops you will find links to the official Cloud Foundry docum
 
 Good luck!
 
-0. Prerequisites
+[0. Prerequisites](https://github.com/ricktebrake/pcf-workshop/wiki/0.-Prerequisites)
 1. Getting started with PCF
 2. Deploying a Spring Boot application
 3. Adding a database
