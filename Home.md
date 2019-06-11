@@ -16,4 +16,4 @@ Good luck!
 
 [4. Scale your app](https://github.com/ricktebrake/pcf-workshop/wiki/4.-Scale-your-app)
 
-5. Deploying a front-end application
+5. Monitoring your application
