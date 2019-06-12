@@ -8,7 +8,7 @@ Good luck!
 
 [0. Prerequisites](https://github.com/ricktebrake/pcf-workshop/wiki/0.-Prerequisites)
 
-[1. Getting started with PCF](https://github.com/ricktebrake/pcf-workshop/wiki/1.-Setting-up-your-environment)
+[1. Setting up your environment](https://github.com/ricktebrake/pcf-workshop/wiki/1.-Setting-up-your-environment)
 
 [2. Deploying your first application](https://github.com/ricktebrake/pcf-workshop/wiki/2.-Deploying-your-first-application)
 
